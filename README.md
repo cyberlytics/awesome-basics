@@ -863,7 +863,9 @@ Werkzeuge:
 ### B.Sc.: Bonusliste
 
 - Kostenloser Loot: [Swag opportunities for developers](https://devswag.io/)
-- Weiterbildung: **[roadmap.sh](https://roadmap.sh/)** (free educational roadmaps for software engineers)
+- Weiterbildung Tech Career:
+	- Kernfachlichkeit Informatik/KI: **[roadmap.sh](https://roadmap.sh/)** (free educational roadmaps for software engineers)
+	- Business Basics für Informatiker: levelupskills [Business](https://levelupskills.io/tracks/business/roadmap), [Marketing](https://levelupskills.io/tracks/marketing/roadmap), [Product Management](https://levelupskills.io/tracks/product-management/roadmap)
 - Berufliche Wegfindung / Persönliche Karriere
 	- (€:) Buch [Durchstarten zum Traumjob](https://www.amazon.de/s?k=Durchstarten+zum+Traumjob) von Richard Nelson Bolles (engl. Original: **[What Color Is Your Parachute?](https://www.amazon.de/s?k=what+color+is+your+parachute)**)
 	- Vorbereitung auf die Stilblüten der Arbeitswelt: Buch [Die Humanisierung der Organisation: Wie man dem Menschen gerecht wird, indem man den Großteil seines Wesens ignoriert](https://www.amazon.de/dp/3800667576/) von Matthiesen, Muster & Laudenbach
